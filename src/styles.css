@@ -1,0 +1,109 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f3f4f6;
+  color: #111827;
+}
+
+body[data-theme="dark"] {
+  background: #111827;
+  color: #f9fafb;
+}
+
+.app {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.intro {
+  font-size: 18px;
+}
+
+.card {
+  background: white;
+  color: #111827;
+  padding: 20px;
+  margin: 18px 0;
+  border-radius: 12px;
+  border: 1px solid #d1d5db;
+}
+
+body[data-theme="dark"] .card {
+  background: #1f2937;
+  color: #f9fafb;
+  border-color: #374151;
+}
+
+input,
+textarea {
+  display: block;
+  width: 100%;
+  max-width: 420px;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #9ca3af;
+  border-radius: 6px;
+}
+
+textarea {
+  min-height: 90px;
+}
+
+button {
+  padding: 8px 12px;
+  margin: 6px 6px 6px 0;
+  border: 1px solid #6b7280;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.todo {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 520px;
+  padding: 8px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.todo label {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.todo input {
+  width: auto;
+}
+
+.done {
+  text-decoration: line-through;
+  opacity: 0.65;
+}
+
+pre {
+  background: #111827;
+  color: #f9fafb;
+  padding: 12px;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+th,
+td {
+  border: 1px solid #d1d5db;
+  padding: 8px;
+  text-align: left;
+  word-break: break-word;
+}
